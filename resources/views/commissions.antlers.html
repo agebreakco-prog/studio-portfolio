@@ -1,0 +1,17 @@
+{{ partial:page_header }}
+<div class="mx-auto max-w-6xl px-5 mt-10 grid gap-10 md:grid-cols-2">
+  <article class="prose-site">{{ content | markdown }}</article>
+  <div>
+{{ form:create in="contact" }}
+  {{ if success }}<p class="rounded bg-soft border border-line p-4">Thank you, your message was sent.</p>{{ /if }}
+  {{ if errors }}<ul class="mb-4 text-sm text-red-700">{{ errors }}<li>{{ value }}</li>{{ /errors }}</ul>{{ /if }}
+  <div class="grid gap-4 max-w-xl">
+    <label class="grid gap-1 text-sm">Name<input name="name" value="{{ old:name }}" class="rounded border border-line bg-white px-3 py-2"></label>
+    <label class="grid gap-1 text-sm">Email<input type="email" name="email" value="{{ old:email }}" class="rounded border border-line bg-white px-3 py-2"></label>
+    <label class="grid gap-1 text-sm">Message<textarea name="message" rows="5" class="rounded border border-line bg-white px-3 py-2">{{ old:message }}</textarea></label>
+    <button class="btn justify-self-start">Send</button>
+  </div>
+{{ /form:create }}
+
+  </div>
+</div>

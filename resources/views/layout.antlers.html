@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site:short_locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title ?? settings:site_name }} | {{ settings:site_name }}</title>
+  <meta name="description" content="{{ meta_description ?? settings:tagline }}">
+  {{ vite src="resources/css/site.css|resources/js/site.js" }}
+</head>
+<body class="bg-paper text-ink font-body antialiased">
+  {{ partial:header }}
+  <main>{{ template_content }}</main>
+  {{ partial:footer }}
+</body>
+</html>

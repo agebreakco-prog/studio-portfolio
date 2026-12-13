@@ -1,0 +1,9 @@
+{{ partial:page_header title="Series" intro="Bodies of work." }}
+<div class="mx-auto max-w-6xl px-5 mt-10 grid gap-5 md:grid-cols-3">
+  {{ taxonomy:series }}
+    <a href="{{ url }}" class="block border border-line p-6 hover:bg-soft">
+      <p class="text-xl font-light">{{ title }}</p>
+      <p class="mt-1 text-sm text-muted">{{ description }}</p>
+    </a>
+  {{ /taxonomy:series }}
+</div>

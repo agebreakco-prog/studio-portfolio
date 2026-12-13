@@ -1,0 +1,22 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fbfbf9;
+  --color-soft: #f0efea;
+  --color-ink: #1d1d1b;
+  --color-muted: #6b6a64;
+  --color-line: #dddcd5;
+  --color-brand: #1d1d1b;
+  --color-accent: #b4532a;
+  --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer components {
+  .btn { @apply inline-block rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white hover:opacity-90; }
+  .btn-ghost { @apply inline-block rounded-full border border-brand px-6 py-3 text-sm font-semibold text-brand hover:bg-soft; }
+  .prose-site { @apply max-w-none leading-relaxed; }
+  .prose-site p { @apply mb-4; }
+  .prose-site h2 { @apply font-display text-2xl text-brand mt-8 mb-3; }
+}

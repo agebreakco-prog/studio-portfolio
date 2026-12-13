@@ -1,0 +1,6 @@
+title: Works
+route: '/works/{slug}'
+sort_dir: asc
+sort_by: year
+taxonomies:
+  - series

@@ -1,0 +1,8 @@
+title: SEO
+fields:
+  -
+    handle: meta_description
+    field:
+      type: text
+      display: 'Meta description'
+      character_limit: 160

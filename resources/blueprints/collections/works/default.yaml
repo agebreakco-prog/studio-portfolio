@@ -1,0 +1,22 @@
+title: Default
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          - { handle: title, field: { type: text, display: Title, validate: required } }
+          - { handle: year, field: { type: integer, display: Year, width: 25 } }
+          - { handle: medium, field: { type: text, display: Medium, width: 25 } }
+          - { handle: size, field: { type: text, display: Size, width: 25 } }
+          - { handle: available, field: { type: toggle, display: 'Available', default: true, width: 25 } }
+          - { handle: price, field: { type: text, display: 'Price (optional)' } }
+          - { handle: series, field: { type: terms, taxonomy: series, display: Series, max_items: 1 } }
+          - { handle: image, field: { type: assets, display: Image, max_files: 1, container: assets } }
+          - { handle: statement, field: { type: markdown, display: 'About this work' } }
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          - { handle: slug, field: { type: slug, localizable: true } }

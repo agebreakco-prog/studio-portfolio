@@ -1,0 +1,17 @@
+title: Default
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          - { handle: title, field: { type: text, display: Title, validate: required } }
+          - { handle: intro, field: { type: textarea, display: Intro } }
+          - { handle: content, field: { type: markdown, display: Content } }
+          - { handle: meta_description, field: { type: text, display: 'Meta description' } }
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          - { handle: slug, field: { type: slug, localizable: true } }

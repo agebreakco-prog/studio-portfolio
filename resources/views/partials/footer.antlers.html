@@ -1,0 +1,19 @@
+<footer class="mt-24 border-t border-line bg-soft">
+  <div class="mx-auto max-w-6xl px-5 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div>
+      <p class="font-display text-xl text-brand">{{ settings:site_name }}</p>
+      <p class="mt-2 text-muted">{{ settings:tagline }}</p>
+    </div>
+    <div>
+      <p class="font-semibold">Visit &amp; contact</p>
+      <p class="mt-2 text-muted">{{ settings:address }}<br>{{ settings:email }}<br>{{ settings:phone }}</p>
+    </div>
+    <div>
+      <p class="font-semibold">Follow</p>
+      {{ settings:social }}
+        <a class="block mt-1 text-muted hover:text-brand" href="{{ url }}">{{ label }}</a>
+      {{ /settings:social }}
+    </div>
+  </div>
+  <p class="text-center text-xs text-muted pb-6">&copy; {{ now format="Y" }} {{ settings:site_name }}</p>
+</footer>

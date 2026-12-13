@@ -1,0 +1,16 @@
+{{ partial:page_header title="Works" intro="Filter by series." }}
+<div class="mx-auto max-w-6xl px-5 mt-8">
+  <p class="flex flex-wrap gap-2 text-sm">
+    <a href="/works" class="btn-ghost !py-1">All</a>
+    {{ taxonomy:series }}<a href="{{ url }}" class="btn-ghost !py-1">{{ title }}</a>{{ /taxonomy:series }}
+  </p>
+  <div class="mt-8 grid gap-5 grid-cols-2 md:grid-cols-3">
+    {{ collection:works sort="year:desc" }}
+      <a href="{{ url }}" class="block">
+        {{ if image }}{{ image }}<img src="{{ glide:url width="800" }}" alt="{{ alt ?? title }}" class="w-full aspect-[4/5] object-cover bg-soft">{{ /image }}
+        {{ else }}<div class="aspect-[4/5] bg-soft"></div>{{ /if }}
+        <p class="mt-2 text-sm">{{ title }} <span class="text-muted">{{ year }}</span>{{ unless available }} <span class="text-accent">sold</span>{{ /unless }}</p>
+      </a>
+    {{ /collection:works }}
+  </div>
+</div>

@@ -1,0 +1,15 @@
+<section class="mx-auto max-w-6xl px-5 pt-14">
+  <h1 class="text-4xl md:text-6xl font-light tracking-tight">{{ settings:site_name }}</h1>
+  <p class="mt-4 max-w-xl text-muted">{{ intro }}</p>
+</section>
+<section class="mx-auto max-w-6xl px-5 mt-10 grid gap-5 grid-cols-2 md:grid-cols-3">
+  {{ collection:works limit="6" sort="year:desc" }}
+    <a href="{{ url }}" class="group block">
+      {{ if image }}{{ image }}<img src="{{ glide:url width="800" }}" alt="{{ alt ?? title }}" class="w-full aspect-[4/5] object-cover bg-soft">{{ /image }}
+      {{ else }}<div class="aspect-[4/5] bg-soft group-hover:bg-line"></div>{{ /if }}
+      <p class="mt-2 text-sm">{{ title }} <span class="text-muted">{{ year }}</span></p>
+    </a>
+  {{ /collection:works }}
+</section>
+<p class="mx-auto max-w-6xl px-5 mt-8"><a href="/works" class="btn">All works</a> <a href="/commissions" class="btn-ghost">Commissions</a></p>
+<section class="mx-auto max-w-3xl px-5 mt-16 prose-site">{{ content | markdown }}</section>

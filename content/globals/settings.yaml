@@ -1,0 +1,13 @@
+title: Settings
+data:
+  site_name: 'Mara Lind Studio'
+  tagline: 'Paintings, prints and photographs. Commissions open.'
+  address: |-
+    Studio 4, Harbour Works
+    Sampletown
+  email: studio@example.com
+  phone: '+00 000 000 000'
+  social:
+    -
+      label: Instagram
+      url: 'https://instagram.com/example'

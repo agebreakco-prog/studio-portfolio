@@ -1,0 +1,17 @@
+{{ partial:page_header }}
+<div class="mx-auto max-w-5xl px-5 mt-10 grid gap-8 md:grid-cols-3">
+  <div class="md:col-span-2">
+    {{ if image }}{{ image }}<img src="{{ glide:url width="1400" }}" alt="{{ alt ?? title }}" class="w-full">{{ /image }}
+    {{ else }}<div class="aspect-[4/5] bg-soft"></div>{{ /if }}
+  </div>
+  <aside class="text-sm leading-7">
+    <p>{{ medium }}<br>{{ size }}<br>{{ year }}</p>
+    <p class="mt-2">{{ if available }}<span class="text-accent">Available</span>{{ else }}<span class="text-muted">Sold</span>{{ /if }}{{ if price }} - {{ price }}{{ /if }}</p>
+    <div class="mt-4 prose-site">{{ statement | markdown }}</div>
+    <p class="mt-6"><a href="/contact" class="btn">Enquire</a></p>
+    <p class="mt-6 flex justify-between">
+      {{ collection:previous }}<a href="{{ url }}">&larr; Previous</a>{{ /collection:previous }}
+      {{ collection:next }}<a href="{{ url }}">Next &rarr;</a>{{ /collection:next }}
+    </p>
+  </aside>
+</div>

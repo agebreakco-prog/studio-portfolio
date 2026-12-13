@@ -1,0 +1,21 @@
+tree:
+  -
+    id: nav-0
+    title: Works
+    url: /works
+  -
+    id: nav-1
+    title: Series
+    url: /series
+  -
+    id: nav-2
+    title: About
+    url: /about
+  -
+    id: nav-3
+    title: Commissions
+    url: /commissions
+  -
+    id: nav-4
+    title: Contact
+    url: /contact

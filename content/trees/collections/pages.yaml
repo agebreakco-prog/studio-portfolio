@@ -1,0 +1,11 @@
+tree:
+  -
+    entry: pag-home
+  -
+    entry: pag-works
+  -
+    entry: pag-about
+  -
+    entry: pag-commissions
+  -
+    entry: pag-contact

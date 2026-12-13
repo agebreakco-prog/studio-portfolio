@@ -1,0 +1,16 @@
+<header class="border-b border-line bg-paper/90 backdrop-blur sticky top-0 z-10">
+  <div class="mx-auto max-w-6xl px-5 py-4 flex items-center justify-between">
+    <a href="/" class="font-display text-2xl text-brand">{{ settings:site_name }}</a>
+    <nav class="hidden md:flex gap-7 text-sm">
+      {{ nav:main }}
+        <a href="{{ url }}" class="hover:text-brand {{ if is_current || is_parent }}text-brand font-semibold{{ /if }}">{{ title }}</a>
+      {{ /nav:main }}
+    </nav>
+    <button data-nav-toggle class="md:hidden text-sm border border-line rounded px-3 py-1" aria-label="Menu">Menu</button>
+  </div>
+  <nav id="mobile-nav" class="hidden md:hidden border-t border-line px-5 py-3 flex flex-col gap-3 text-sm">
+    {{ nav:main }}
+      <a href="{{ url }}">{{ title }}</a>
+    {{ /nav:main }}
+  </nav>
+</header>

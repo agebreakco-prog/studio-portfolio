@@ -1,0 +1,10 @@
+{{ partial:page_header }}
+<div class="mx-auto max-w-6xl px-5 mt-10 grid gap-5 grid-cols-2 md:grid-cols-3">
+  {{ collection:works taxonomy:series="{slug}" sort="year:desc" }}
+    <a href="{{ url }}" class="block">
+      {{ if image }}{{ image }}<img src="{{ glide:url width="800" }}" alt="{{ alt ?? title }}" class="w-full aspect-[4/5] object-cover bg-soft">{{ /image }}
+      {{ else }}<div class="aspect-[4/5] bg-soft"></div>{{ /if }}
+      <p class="mt-2 text-sm">{{ title }}</p>
+    </a>
+  {{ /collection:works }}
+</div>
