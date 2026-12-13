@@ -1,0 +1,7 @@
+{
+  "name": "agebreakco-prog/studio-portfolio",
+  "description": "Statamic 5 starter kit for artists and photographers: works, series, about and a commissions form.",
+  "type": "statamic-starter-kit",
+  "license": "proprietary",
+  "require": { "statamic/cms": "^5.0" }
+}

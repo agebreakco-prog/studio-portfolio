@@ -1,0 +1,12 @@
+export_paths:
+  - content
+  - resources/blueprints
+  - resources/fieldsets
+  - resources/forms
+  - resources/views
+  - resources/css
+  - resources/js
+  - package.json
+  - vite.config.js
+
+dependencies: {}
